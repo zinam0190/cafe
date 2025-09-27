@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nescafé Landing Page</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #c8102e; /* Nescafe red */
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #8b0e20;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 20px;
+      text-align: center;
+      background: #fdf3f0;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #c8102e;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    /* Products Section */
+    .products {
+      padding: 60px 20px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #c8102e;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .product {
+      background: #fdf3f0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    /* Lifestyle Section */
+    .lifestyle {
+      padding: 60px 20px;
+      background: url("https://images.unsplash.com/photo-1529070538774-1843cb3265df") no-repeat center center/cover;
+      color: #fff;
+      text-align: center;
+    }
+
+    .lifestyle h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .lifestyle p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Footer */
+    footer {
+      background: #c8102e;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Awaken Your Senses</h1>
+    <p>The perfect coffee to start your day, anytime, anywhere.</p>
+    <a href="#products" class="btn">Discover Flavours</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Nescafé</h2>
+    <p>Nescafé has been bringing people together over coffee for decades. With its rich aroma and bold flavors, Nescafé is more than just coffee—it’s a way to connect, energize, and inspire. Whether it’s your morning ritual or an evening conversation, every cup is filled with warmth and passion.</p>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="classic.jpg" alt="Nescafe Classic">
+        <h3>Nescafé Classic</h3>
+        <p>The timeless taste that wakes you up and keeps you going strong.</p>
+      </div>
+      <div class="product">
+        <img src="gold.jpg" alt="Nescafe Gold">
+        <h3>Nescafé Gold</h3>
+        <p>A premium blend for those who enjoy a rich and smooth coffee experience.</p>
+      </div>
+      <div class="product">
+        <img src="3in1.jpg" alt="Nescafe 3-in-1">
+        <h3>Nescafé 3-in-1</h3>
+        <p>Enjoy coffee, creamer, and sugar in one convenient mix.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle Section -->
+  <section class="lifestyle">
+    <h2>Your Coffee, Your Way</h2>
+    <p>From busy mornings to cozy evenings, Nescafé fits every moment of your life. Share a cup with friends, family, or simply enjoy it yourself.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on:
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </p>
+    <p>&copy; 2025 Nescafé. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
